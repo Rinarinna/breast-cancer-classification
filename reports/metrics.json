@@ -1,0 +1,54 @@
+[
+  {
+    "model": "Logistic",
+    "auc": 0.998102,
+    "ap": 0.997362,
+    "gini": 0.996203,
+    "recall": 0.984375,
+    "precision": 0.984375,
+    "tn": 106,
+    "fp": 1,
+    "fn": 1,
+    "tp": 63,
+    "training_rows": 398
+  },
+  {
+    "model": "Trimmed logistic",
+    "auc": 0.99854,
+    "ap": 0.997783,
+    "gini": 0.997079,
+    "recall": 0.96875,
+    "precision": 1.0,
+    "tn": 107,
+    "fp": 0,
+    "fn": 2,
+    "tp": 62,
+    "training_rows": 344
+  },
+  {
+    "model": "RBF SVM",
+    "auc": 0.99781,
+    "ap": 0.996739,
+    "gini": 0.995619,
+    "recall": 0.96875,
+    "precision": 0.96875,
+    "tn": 105,
+    "fp": 2,
+    "fn": 2,
+    "tp": 62,
+    "training_rows": 398
+  },
+  {
+    "model": "Random forest",
+    "auc": 0.991311,
+    "ap": 0.986652,
+    "gini": 0.982623,
+    "recall": 0.90625,
+    "precision": 0.920635,
+    "tn": 102,
+    "fp": 5,
+    "fn": 6,
+    "tp": 58,
+    "training_rows": 398
+  }
+]
